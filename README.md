@@ -80,10 +80,8 @@ git push -u origin main
 ---
 
 ## 📂 Assets (to be added in Phase 7)
-- `assets/architecture_diagram.png`
-- `assets/cover_page_banner.png`
+![Architecture Diagram](assets/architecture_diagram.png)
+![Cover Page Banner](assets/cover_page_banner.png)
 
-*These images will be embedded here once generated.*
-
-## 📖 Demo script (Phase 8)
+## 📖 Demo script (Phasephp 8)
 See `DEMO_SCRIPT.txt` for a narrated walkthrough of the live demo.
