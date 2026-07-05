@@ -70,7 +70,7 @@ git init
 git add .
 git commit -m "Initial commit: travel-planner ADK agent"
 git branch -M main
-git remote add origin https://github.com/github.com/Hemanth-krishna7/travel-planner.git
+git remote add origin https://github.com/Hemanth-krishna7/travel-planner.git
 git push -u origin main
 ```
 3. Verify that `.gitignore` protects secrets (`.env`, `.venv/`, `__pycache__/`, `.adk/`).
